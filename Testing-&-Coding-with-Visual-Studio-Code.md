@@ -7,7 +7,7 @@ Visual Studio Code is a free Windows program that helps you work with a code pro
 - Install Python (newest version, currently 3.13) from MS store (search Python)
 - Check that Python is working: Open command prompt and type: `python -3 --version`
   - To find Command Prompt, search windows for "Command Prompt" or "cmd")<br><img src="https://github.com/user-attachments/assets/3434aa24-2f28-416d-a4ce-6d7b523f4c1c" alt="Find Command Prompt on Windows" width="600" height="auto">
-- Create a workspace folder (I called mine "code" inside my Documents), then open VS Code and open that folder
+- Create a workspace folder (I called mine "code" inside of my Documents folder), then open VS Code and open that folder
 - Install Python extension for Visual Studio Code<br><img src="https://github.com/user-attachments/assets/93da251f-4441-4840-8419-36cd69a9e1f5" alt="VS Code extensions" width="600" height="auto">
 - Create a virtual environment: https://code.visualstudio.com/docs/python/python-tutorial#_create-a-virtual-environment 
 - Connect GitHub: [ https://code.visualstudio.com/docs/sourcecontrol/github](https://code.visualstudio.com/docs/sourcecontrol/github) 
