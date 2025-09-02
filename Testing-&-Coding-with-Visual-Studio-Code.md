@@ -11,10 +11,16 @@ Visual Studio Code is a free Windows program that helps you work with a code pro
 - Install Python extension for Visual Studio Code<br><img src="https://github.com/user-attachments/assets/93da251f-4441-4840-8419-36cd69a9e1f5" alt="VS Code extensions" width="600" height="auto">
 - Create a virtual environment: https://code.visualstudio.com/docs/python/python-tutorial#_create-a-virtual-environment 
 - Connect GitHub: [ https://code.visualstudio.com/docs/sourcecontrol/github](https://code.visualstudio.com/docs/sourcecontrol/github) 
-  - Install Git, add to PATH (PortableGit\bin), add VS github extension, restart VS Code, "Publish to GitHub" button, signin, authenticate (weird Windows popup?), clone repository (add to workspace or make new workspace? CAREFUL, THIS CAN BREAK VENV), authenticate (weird Windows popup?), open README
-  - Launch virtual env: `./venv/Scripts/activate`
-  - Install all prerequisites: `pip install -r requirements.txt`
-- Make a change, Run it, Test it
+  - Install Git
+  - Add Git to your computer's PATH environment variable (PortableGit\bin)
+  - Add VS GitHub extension
+  - Close and Reopen VS Code
+  - Click the "Publish to GitHub" button, sign in to Github, authenticate to GitHub (via a weird Windows popup?)
+  - Clone repository (add to workspace or make new workspace? CAREFUL, THIS CAN BREAK VENV), authenticate to GitHub again (via a weird Windows popup?)
+  - Open the README file in VS Code
+  - Launch virtual env by typing this in the VS Code console: `./venv/Scripts/activate`
+  - Install all prerequisites (via the console): `pip install -r requirements.txt`
+- Make a small change, Run it, Test it
 - Commit when ready
 
 # Suggested Process for Code Changes
