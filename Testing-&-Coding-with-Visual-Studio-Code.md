@@ -3,11 +3,12 @@
 Visual Studio Code is a free Windows program that helps you work with a code project on your own computer. It includes great tools for viewing and editing code, along with tools for running and testing your changes without having to send them to GitHub and wait 5 minutes for a free server to run them (such as Render.com, which is what we use for this project). Once you've tested and perfected your code changes, VS Code also helps you commit your changes to GitHub so everyone can benefit from your brilliance.
 
 # Setting Up VS Code
-- Install from the Microsoft Store app on your Windows computer
-- Install Python (3.13?) from MS store
-- Test: open command prompt, run: `python -3 --version`
-- Create a workspace folder, open VS code, open that folder
-- Install Python extension for Visual Studio Code
+- Install VS Code from the Microsoft Store app on your Windows computer (search Visual Studio Code)
+- Install Python (newest version, currently 3.13) from MS store (search Python)
+- Check that Python is working: Open command prompt and type: `python -3 --version`
+  - To find Command Prompt, search windows for "Command Prompt" or "cmd")<br><img src="https://github.com/user-attachments/assets/3434aa24-2f28-416d-a4ce-6d7b523f4c1c" alt="Find Command Prompt on Windows" width="600" height="auto">
+- Create a workspace folder (I called mine "code" inside my Documents), then open VS Code and open that folder
+- Install Python extension for Visual Studio Code<br><img src="https://github.com/user-attachments/assets/93da251f-4441-4840-8419-36cd69a9e1f5" alt="VS Code extensions" width="600" height="auto">
 - Create a virtual environment: https://code.visualstudio.com/docs/python/python-tutorial#_create-a-virtual-environment 
 - Connect GitHub: [ https://code.visualstudio.com/docs/sourcecontrol/github](https://code.visualstudio.com/docs/sourcecontrol/github) 
   - Install Git, add to PATH (PortableGit\bin), add VS github extension, restart VS Code, "Publish to GitHub" button, signin, authenticate (weird Windows popup?), clone repository (add to workspace or make new workspace? CAREFUL, THIS CAN BREAK VENV), authenticate (weird Windows popup?), open README
