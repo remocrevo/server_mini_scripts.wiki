@@ -1,6 +1,6 @@
 # Overview
 
-This guide helps you set up Visual Studio Code, Git, and a Python virtual environment on a Windows 10 laptop.
+This guide helps you set up Visual Studio Code, Git, and a Python virtual environment on a Windows laptop.
 
 Visual Studio Code is a free Windows program that helps you work with a code project on your own computer. It includes great tools for viewing and editing code, along with tools for running and testing your changes without having to send them to GitHub and wait 5 minutes for a free server to run them (such as Render.com, which is what we use for this project). Once you've tested and perfected your code changes, VS Code also helps you commit your changes to GitHub so everyone can benefit from your brilliance.
 
