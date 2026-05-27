@@ -13,7 +13,7 @@ Visual Studio Code is a free Windows program that helps you work with a code pro
 - Install Python extension for Visual Studio Code<br><img src="https://github.com/user-attachments/assets/93da251f-4441-4840-8419-36cd69a9e1f5" alt="VS Code extensions" width="600" height="auto">
 - Create a virtual environment: https://code.visualstudio.com/docs/python/python-tutorial#_create-a-virtual-environment 
 - Connect GitHub: [ https://code.visualstudio.com/docs/sourcecontrol/github](https://code.visualstudio.com/docs/sourcecontrol/github) 
-  - Follow the detailed instructions below.
+  - Follow the detailed instructions below to install Portable Git, connect to GitHub and setup your project.
 - When you have Git working and are connected to GitHub, make a small change to your code, Run it, Test it
 - Commit when ready
 
